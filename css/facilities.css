@@ -1,0 +1,36 @@
+.facility-card {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.facility-card img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin-top: 15px;
+}
+
+.facilities-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.facility-card {
+    width: 300px;
+}
+
+.facility-card {
+    width: 300px;
+    box-sizing: border-box;
+}
+
+.facility-card.selected {
+    border: 2px solid #176b3a;
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}

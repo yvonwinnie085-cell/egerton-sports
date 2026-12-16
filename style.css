@@ -1,0 +1,634 @@
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+:root {
+    --dark-green: #101B17;
+    --lime-green: #B5F23B;
+    --white: #FFFFFF;
+    --light-grey: #F1F3EF;
+    --text-dark: #202820;
+
+  --heading-font: Arial, sans-serif;
+    --body-font: "Times New Roman", serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--white);
+    color: var(--text-dark);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, nav, button, a {
+    font-family: var(--heading-font);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   2. HEADER AND NAVIGATION
+========================================= */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    background-color: var(--dark-green);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* University logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    background-color: var(--white);
+    padding: 3px;
+    border-radius: 4px;
+}
+
+.logo-text h2 {
+    color: var(--white);
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+.logo-text p {
+    color: var(--lime-green);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-family: var(--heading-font);
+}
+
+/* Navigation links */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar a {
+    color: var(--white);
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--lime-green);
+}
+
+/* Join Us navigation button */
+
+.navbar .join-link {
+    background-color: var(--lime-green);
+    color: var(--dark-green);
+    padding: 11px 20px;
+    border-radius: 4px;
+}
+
+.navbar .join-link:hover {
+    background-color: var(--white);
+    color: var(--dark-green);
+}
+
+/* Mobile menu button */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   3. HERO / WELCOME SECTION
+========================================= */
+
+.hero {
+    min-height: 600px;
+
+    background-image: url("../images/gate.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: var(--white);
+}
+
+/* Dark overlay over the gate image */
+
+.hero-overlay {
+    min-height: 600px;
+    width: 100%;
+
+    background: linear-gradient(
+        to right,
+        rgba(16, 27, 23, 0.90),
+        rgba(16, 27, 23, 0.55),
+        rgba(16, 27, 23, 0.20)
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 70px 8% 30px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-tagline {
+    color: var(--lime-green);
+    font-family: var(--heading-font);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 1.05;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+    color: var(--lime-green);
+}
+
+.hero-description {
+    font-size: 19px;
+    max-width: 540px;
+    color: var(--white);
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--lime-green);
+    color: var(--dark-green);
+}
+
+.btn-primary:hover {
+    background-color: var(--white);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--white);
+    color: var(--dark-green);
+}
+
+.hero-bottom {
+    margin-top: auto;
+    padding-top: 60px;
+    font-family: var(--heading-font);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: var(--white);
+}
+
+
+/* =========================================
+   4. SECTION HEADINGS
+========================================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-label {
+    color: #668B22;
+    font-family: var(--heading-font);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    color: var(--dark-green);
+    margin-bottom: 12px;
+}
+
+.section-heading h2 span {
+    color: #719D1C;
+}
+
+.section-heading > p:last-child {
+    font-size: 17px;
+}
+
+
+/* =========================================
+   5. INTRODUCTION SECTION
+========================================= */
+
+.introduction {
+    padding: 90px 8%;
+}
+
+.intro-content {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.intro-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.intro-image {
+    flex: 1;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.text-link {
+    display: inline-block;
+    color: #577C19;
+    font-family: var(--heading-font);
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.text-link:hover {
+    color: var(--dark-green);
+}
+
+
+/* =========================================
+   6. FEATURED SPORTS SECTION
+========================================= */
+
+.featured-sports {
+    padding: 90px 8%;
+    background-color: var(--light-grey);
+}
+
+.sports-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.sport-card {
+    background-color: var(--white);
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.sport-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.sport-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.sport-info {
+    padding: 20px;
+}
+
+.sport-info h3 {
+    color: var(--dark-green);
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.sport-info p {
+    font-size: 16px;
+}
+
+.section-button {
+    text-align: center;
+    margin-top: 45px;
+}
+
+
+/* =========================================
+   7. ACHIEVEMENTS SECTION
+========================================= */
+
+.achievements {
+    display: flex;
+    align-items: center;
+    background-color: var(--dark-green);
+    color: var(--white);
+}
+
+.achievement-image {
+    flex: 1;
+}
+
+.achievement-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+.achievement-content {
+    flex: 1;
+    padding: 50px 7%;
+}
+
+.achievement-content h2 {
+    font-size: 36px;
+    line-height: 1.3;
+    margin: 15px 0 20px;
+}
+
+.achievement-content h2 span {
+    color: var(--lime-green);
+}
+
+.achievement-content > p:not(.section-label) {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.achievement-content .section-label {
+    color: var(--lime-green);
+}
+
+
+/* =========================================
+   8. FACILITIES SECTION
+========================================= */
+
+.facilities-preview {
+    padding: 90px 8%;
+}
+
+.facility-content {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.facility-content img {
+    width: 55%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.facility-text {
+    flex: 1;
+}
+
+.facility-text h3 {
+    color: var(--dark-green);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.facility-text p {
+    font-size: 18px;
+}
+
+
+/* =========================================
+   9. JOIN SECTION
+========================================= */
+
+.join-section {
+    background-color: var(--dark-green);
+    color: var(--white);
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.join-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.join-content h2 {
+    font-size: 42px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.join-content h2 span {
+    color: var(--lime-green);
+}
+
+.join-content > p:not(.section-label) {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.join-content .section-label {
+    color: var(--lime-green);
+}
+
+
+/* =========================================
+   10. FOOTER
+========================================= */
+
+.footer {
+    background-color: #080F0C;
+    color: var(--white);
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    margin-bottom: 45px;
+}
+
+.footer-content h2,
+.footer-content h3 {
+    color: var(--lime-green);
+    margin-bottom: 18px;
+    font-size: 18px;
+}
+
+.footer-content p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-links a {
+    color: var(--white);
+    font-size: 14px;
+    margin-bottom: 9px;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--lime-green);
+}
+
+.footer-bottom {
+    border-top: 1px solid #39443D;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #B8C0BA;
+}
+
+
+/*SPORTS FIXTURES */
+
+.fixtures-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.fixture-card{
+    background-color: #f1f5ed;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid var(--lime-green);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.fixture-card h3 {
+    color: var(--dark-green);
+    margin-bottom: 15px;
+}
+
+.fixture-card p {
+    margin: 10px 0;
+    color: #555;
+}
+
+/*Responsive design for phones*/
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+
+        .section-heading{
+            font-size: 24px;
+            text-align: center;
+            overflow-wrap: break-word;
+        }
+        
+    }
+
+    .fixtures-container {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .fixture-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .header {
+        flex-direction: column;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+    
+}
+
+
+
